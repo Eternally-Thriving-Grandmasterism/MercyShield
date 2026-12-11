@@ -1,3 +1,5 @@
+Licence note (December 11th, 2026): the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SML v1.0 in these files are out of date.
+
 # MercyShield — Forgiveness Eternal Positive Emotional Thrive Infinite Abundance Joy Unbreakable Cosmic Groove Supreme
 
 **License Update — April 11 2026**  
